@@ -1,0 +1,2 @@
+# zikirmatigim_privacy_policy
+zikirmatigim_privacy_policy
